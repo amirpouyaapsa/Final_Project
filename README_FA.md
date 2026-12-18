@@ -4,7 +4,7 @@
 
 ## پیش‌نمایش زنده
 
-**[مشاهدهٔ وب‌سایت بازارینو](https://amirpouyaapsa.github.io/karyar_final_project/)**
+**[مشاهدهٔ وب‌سایت بازارینو](https://amirpouyaapsa.github.io/Final_Project//)**
 
 برای مشاهدهٔ نسخهٔ آنلاین پروژه، روی لینک بالا کلیک کنید.
 

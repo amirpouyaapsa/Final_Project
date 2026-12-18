@@ -9,7 +9,7 @@ design, responsive layout, and accessibility.
 ## Live Demo
 
 **[View the Bazarino
-Website](https://amirpouyaapsa.github.io/karyar_final_project/)**
+Website](https://amirpouyaapsa.github.io/Final_Project)**
 
 Click the link above to explore the live version of the project.
 
